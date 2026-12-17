@@ -29,3 +29,7 @@ yarn-error.log*
 
 # Local dev storage fallback
 /.local-storage
+
+# TypeScript build info
+*.tsbuildinfo
+
