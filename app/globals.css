@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #edeae3;
+  --paper-cream: #f8f6f1;
+  --ink: #121212;
+  --muted-ink: #5f5b53;
+}
+
+html,
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display), Impact, "Arial Narrow", sans-serif;
+  letter-spacing: -0.01em;
+}
+
+/* Subtle organic paper card texture and shadow */
+.paper-strip {
+  background-color: var(--paper-cream);
+  box-shadow:
+    0 24px 48px -18px rgba(18, 16, 12, 0.24),
+    0 8px 18px -8px rgba(18, 16, 12, 0.12),
+    0 1px 0 rgba(255, 255, 255, 0.7) inset;
+}
+
+.paper-noise {
+  background-image: radial-gradient(rgba(18, 18, 18, 0.045) 0.65px, transparent 0.65px);
+  background-size: 6px 6px;
+}
+
+/* Accessible focus outline */
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #121212;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
